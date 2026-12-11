@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galleries · Ruwaa Media</title>
+  <meta name="description" content="Wedding, event, sports and portrait photography by Ruwaa Media in North Carolina.">
+  <meta name="theme-color" content="#0b0b0a">
+  <link rel="icon" href="../assets/logo/logo-gold.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/css/components.css">
+  <link rel="stylesheet" href="cinema.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Ruwaa Media home">
+        <img src="../assets/logo/logo-ivory.png" alt="">
+        <span>Ruwaa Media</span>
+      </a>
+      <button class="menu-btn" data-menu-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav" data-menu aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="galleries.html" aria-current="page">Galleries</a>
+        <a href="booking.html">Booking</a>
+        <a class="btn small" href="booking.html">Request a date</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="title-card" data-offscreen-pause>
+      <div class="title-card-bg" aria-hidden="true"><div data-photo="events:4" data-label="off"></div></div>
+      <div class="wrap">
+        <span class="label center">Galleries</span>
+        <h1 class="display">The <em>work</em></h1>
+        <p class="lede">Weddings, events, sports and photo shoots. Choose a collection, then select any photograph to see it full screen.</p>
+      </div>
+    </section>
+
+    <div class="tabs-bar">
+      <div class="wrap">
+        <div class="chips" data-wall-tabs role="group" aria-label="Choose a gallery">
+          <button data-cat="all">All</button>
+          <button data-cat="weddings">Weddings</button>
+          <button data-cat="events">Events</button>
+          <button data-cat="sports">Sports</button>
+          <button data-cat="shoots">Photo Shoots</button>
+        </div>
+        <span class="wall-count" data-wall-count aria-live="polite"></span>
+      </div>
+    </div>
+
+    <section class="wall-section" aria-label="Photographs">
+      <div class="wrap" style="max-width:1480px"><div class="rm-wall" data-wall="all"></div></div>
+    </section>
+
+    <section class="finale" aria-labelledby="finale-title">
+      <div class="finale-bg" aria-hidden="true"><div data-photo="weddings:6" data-label="off"></div></div>
+      <div class="wrap" data-reveal>
+        <span class="label center">Like what you see?</span>
+        <h2 class="display" id="finale-title">Let's talk about <em>your</em> day.</h2>
+        <div class="hero-ctas">
+          <a class="btn gold" href="booking.html">Request your date <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <img class="footer-logo" src="../assets/logo/logo-ivory.png" alt="">
+      <p class="footer-name">Ruwaa Media</p>
+      <p class="footer-tag">Wedding, event, sports and portrait photography in North Carolina.</p>
+      <dl class="footer-credits">
+        <div><dt>Bookings</dt><dd><a data-link="email" data-show href="#">Email</a></dd></div>
+        <div><dt>Follow</dt><dd><a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a><a data-link="facebook" href="#" target="_blank" rel="noopener">Facebook</a><a data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></dd></div>
+        <div><dt>Explore</dt><dd><a href="index.html">Home</a><a href="booking.html">Booking</a></dd></div>
+      </dl>
+      <div class="footer-base"><span>&copy; <span data-year></span> Ruwaa Media</span><span>North Carolina</span></div>
+    </div>
+  </footer>
+
+  <script src="../shared/js/config.js"></script>
+  <script src="../shared/js/gallery-data.js"></script>
+  <script src="../shared/js/photos.js"></script>
+  <script src="../shared/js/lightbox.js"></script>
+  <script src="../shared/js/site.js"></script>
+  <script src="cinema.js"></script>
+</body>
+</html>
