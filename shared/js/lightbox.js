@@ -44,6 +44,7 @@
     const frame = document.createElement("div");
     frame.className = "rm-lb-frame";
     frame.style.aspectRatio = p.ratio;
+    frame.style.width = `min(${window.innerWidth < 700 ? 92 : 84}vw, ${(window.innerWidth < 700 ? 70 : 78) * p.ratio}vh)`;
     window.RuwaaPhotos.fill(frame, p, { eager: true });
     stage.appendChild(frame);
     caption.textContent = p.catTitle;
