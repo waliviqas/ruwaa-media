@@ -9,7 +9,7 @@
   <link rel="icon" href="../assets/logo/logo-gold.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Manrope:wght@400;600&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../shared/css/components.css">
   <link rel="stylesheet" href="emerald.css">
 </head>
@@ -43,14 +43,15 @@
         <p class="lead center" style="margin-top:16px">Tell us about your celebration. We'll check our availability and reach out by email and phone with your price.</p>
       </div>
     </section>
-    <section>
-      <div class="wrap">
+    <section class="rsvp-zone">
+      <div class="wrap booking">
         <div class="rsvp" data-reveal>
           <div class="rsvp-head">
             <img src="../assets/logo/logo-gold.png" alt="">
             <span class="kicker">Ruwaa Media · Booking request</span>
           </div>
           <form class="form" data-booking novalidate>
+            <p class="salutation">Dear Ruwaa Media,</p>
             <div class="rm-field s3"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" placeholder="Your name"><span class="rm-field-error"></span></div>
             <div class="rm-field s3"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"><span class="rm-field-error"></span></div>
             <div class="rm-field s3"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(919) 555-0123"><span class="rm-field-error"></span></div>
@@ -76,6 +77,10 @@
             <p style="color:var(--faint);font-size:14px;margin-top:18px" data-done-summary></p>
           </div>
         </div>
+        <aside class="booking-photo" data-reveal style="--d:150ms" aria-label="From our weddings">
+          <div class="frame"><div data-photo="weddings:4" data-label="off"></div></div>
+          <p>A real person reads every request.</p>
+        </aside>
       </div>
     </section>
   </main>

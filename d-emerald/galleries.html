@@ -9,7 +9,7 @@
   <link rel="icon" href="../assets/logo/logo-gold.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Manrope:wght@400;600&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../shared/css/components.css">
   <link rel="stylesheet" href="emerald.css">
 </head>
@@ -40,7 +40,7 @@
       <div class="wrap">
         <span class="kicker">The work</span>
         <h1 class="title">Our <i>galleries</i></h1>
-        <p class="lead center" style="margin-top:16px">Choose a collection, then tap any photograph to see it full size.</p>
+        <p class="lead center" style="margin-top:16px">Choose a collection, then tap any photograph to see it full size. Drag the ring to turn it.</p>
       </div>
     </section>
     <section class="gallery" style="padding-bottom:110px">
@@ -48,6 +48,9 @@
         <div class="chips tabs" data-wall-tabs role="group" aria-label="Choose a gallery">
           <button data-cat="all">All</button><button data-cat="weddings">Weddings</button><button data-cat="events">Events</button><button data-cat="sports">Sports</button><button data-cat="shoots">Photo Shoots</button>
         </div>
+      </div>
+      <div class="wheel gallery-wheel" data-roulette="all" data-hash data-chips="[data-wall-tabs]" data-roulette-opts='{"tilt":-6,"spacing":1.12,"cards":14,"stageRatio":1.4,"cardVh":0.3,"maxW":220}' aria-label="Photo roulette for this gallery"></div>
+      <div class="wrap">
         <div class="rm-wall" data-wall="all"></div>
       </div>
     </section>
