@@ -11,6 +11,14 @@
   // Otherwise the page stays scroll-locked if the window is widened with the menu open.
   window.matchMedia("(min-width: 961px)").addEventListener("change", (m) => { if (m.matches) closeMenu(false); });
 
+  document.querySelectorAll('.form input[type="date"], .form input[type="time"]').forEach((f) => {
+    const sync = () => f.classList.toggle("is-empty", !f.value);
+    sync();
+    f.addEventListener("input", sync);
+    f.addEventListener("change", sync);
+    if (f.form) f.form.addEventListener("reset", () => setTimeout(sync));
+  });
+
   const intro = document.querySelector("[data-intro]");
   if (!intro) return;
   const TEXT = {

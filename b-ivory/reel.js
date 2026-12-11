@@ -1,4 +1,4 @@
-// Home film-strip reel: mixed-width photos drifting slowly and endlessly.
+// Film-strip reel (Home and Galleries): mixed-width photos drifting slowly and endlessly.
 // Pauses on hover and keyboard focus, has a pause button, drags and swipes,
 // steps with arrows, and a click opens the photo full screen.
 (function () {
@@ -248,18 +248,23 @@
     }
   }
 
+  // data-chips="<selector>" lets an outside tab group (the Galleries tabs) drive the reel; data-hash starts on the URL's category.
   document.querySelectorAll("[data-reel]").forEach((el) => {
     const r = new Reel(el);
     const show = (cat) => r.setItems(cat === "all" ? P.all() : P.list(cat));
-    show("all");
-    const chips = el.querySelectorAll("[data-reel-chips] [data-cat]");
+    const hash = (location.hash || "").slice(1);
+    let cur = el.hasAttribute("data-hash") && window.RUWAA_GALLERY.categories.some((c) => c.id === hash) ? hash : "all";
+    show(cur);
+    const group = el.dataset.chips ? document.querySelector(el.dataset.chips) : el.querySelector("[data-reel-chips]");
+    const chips = group ? group.querySelectorAll("[data-cat]") : [];
     chips.forEach((b) =>
       b.addEventListener("click", () => {
-        if (b.getAttribute("aria-pressed") === "true") return;
+        if (b.dataset.cat === cur) return;
+        cur = b.dataset.cat;
         chips.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-        if (reduce) return show(b.dataset.cat);
+        if (reduce) return show(cur);
         el.classList.add("is-swapping");
-        setTimeout(() => { show(b.dataset.cat); el.classList.remove("is-swapping"); }, 260);
+        setTimeout(() => { show(cur); el.classList.remove("is-swapping"); }, 260);
       })
     );
   });

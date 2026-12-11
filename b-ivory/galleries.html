@@ -64,6 +64,19 @@
         </div>
       </div>
     </div>
+    <section class="reel gallery-reel" data-reel data-hash data-chips="[data-wall-tabs]" aria-label="Photo reel for this gallery">
+      <div class="reel-viewport" data-reel-viewport>
+        <div class="reel-track" data-reel-track></div>
+      </div>
+      <div class="wrap reel-bar reel-bar-solo">
+        <div class="reel-ctrl">
+          <p class="reel-hint">Drag, or tap a photo to open it</p>
+          <button type="button" class="rc" data-reel-prev aria-label="Previous photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button>
+          <button type="button" class="rc rc-toggle" data-reel-toggle aria-label="Pause the photo reel"><span class="rc-icon" aria-hidden="true"></span><span data-reel-toggle-label>Pause</span></button>
+          <button type="button" class="rc" data-reel-next aria-label="Next photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>
+        </div>
+      </div>
+    </section>
     <section class="wall-section" aria-labelledby="intro-title">
       <div class="wrap">
         <div class="intro" data-intro>
@@ -110,6 +123,7 @@
   <script src="../shared/js/photos.js"></script>
   <script src="../shared/js/lightbox.js"></script>
   <script src="../shared/js/site.js"></script>
+  <script src="reel.js"></script>
   <script src="ivory.js"></script>
 </body>
 </html>
