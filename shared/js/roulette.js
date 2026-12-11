@@ -66,7 +66,8 @@
     layout() {
       if (!this.cards) return;
       const n = this.cards.length;
-      const w = Math.max(this.opts.minW, Math.min(this.opts.maxW, this.el.clientWidth * this.opts.widthRatio));
+      let w = Math.max(this.opts.minW, Math.min(this.opts.maxW, this.el.clientWidth * this.opts.widthRatio));
+      if (this.opts.cardVh) w = Math.max(this.opts.minW, Math.min(w, (window.innerHeight * this.opts.cardVh) / 1.25));
       const h = w * 1.25;
       this.stepDeg = 360 / n;
       this.radius = (w * this.opts.spacing) / (2 * Math.tan(Math.PI / n));
@@ -87,8 +88,10 @@
       this.cards.forEach((c, i) => {
         let th = (((i * this.stepDeg + this.angle) % 360) + 540) % 360 - 180;
         const f = Math.cos((th * Math.PI) / 180);
-        const vis = Math.max(0, (f - 0.05) / 0.95);
-        c.style.opacity = (0.05 + 0.95 * Math.pow(vis, 1.4)).toFixed(3);
+        const edge = window.innerWidth < 480 && this.opts.edgeMobile != null ? this.opts.edgeMobile : (this.opts.edge != null ? this.opts.edge : 0.05);
+        const vis = Math.max(0, (f - edge) / (1 - edge));
+        c.style.opacity = (vis <= 0 && edge > 0.05 ? 0 : 0.05 + 0.95 * Math.pow(vis, 1.4)).toFixed(3);
+        c.style.visibility = vis <= 0 && edge > 0.05 ? "hidden" : "";
         c.style.filter = `brightness(${(0.45 + 0.55 * vis).toFixed(3)})`;
         c.tabIndex = f > 0.85 ? 0 : -1;
         c.classList.toggle("is-front", Math.abs(th) < this.stepDeg / 2);

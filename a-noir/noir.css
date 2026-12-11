@@ -321,3 +321,32 @@ body.is-leaving { animation: none; opacity: 0; transition: opacity .35s ease; }
 }
 .process .wrap { position: relative; z-index: 1; }
 .section-ornament { padding: 10px 0; }
+
+/* ---- Round 5: critique fixes ---- */
+.hero .rm-roulette-stage, .gallery-reel .rm-roulette-stage { -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+.chips button { font-size: 12.5px; letter-spacing: .2em; color: var(--muted); }
+.hint { font-size: 12px; color: var(--muted); }
+@media (max-width: 760px) {
+  .chips { -webkit-mask-image: linear-gradient(90deg, #000 80%, transparent); mask-image: linear-gradient(90deg, #000 80%, transparent); }
+}
+.section { padding: clamp(88px, 10vw, 140px) 0; }
+.cta.section { padding-top: clamp(70px, 8vw, 110px); }
+/* Booking band in deep emerald (green as the secondary accent) */
+.process { background: radial-gradient(80% 120% at 50% 0%, #133528, #0c241b 70%); border-block: 1px solid rgba(201,163,92,.22); }
+.process .step { border-top-color: rgba(232,201,135,.22); }
+.process .note i { box-shadow: 0 0 0 6px rgba(232,201,135,.15); }
+.process-cta { margin-top: 44px; }
+/* Galleries page roulette */
+.gallery-reel { padding: 34px 0 6px; }
+/* Booking */
+.salutation { margin: 0 0 4px; font: 300 italic 30px/1.2 var(--serif); color: var(--ink); }
+.form textarea { resize: none; min-height: 150px; }
+.form-foot { margin-top: 0; }
+@media (max-width: 1080px) {
+  .booking { display: flex; flex-direction: column-reverse; gap: 50px; }
+  .booking-aside .rm-photo { aspect-ratio: 16/9; }
+  .booking-aside .quote p { font-size: 21px; }
+}
+.hero { padding-top: 86px; }
+.hero .rm-roulette-controls { margin-top: 10px; }
+.hero-ctas { margin-top: 16px; }

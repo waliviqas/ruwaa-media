@@ -54,7 +54,9 @@
     const opts = el.dataset.rouletteOpts ? JSON.parse(el.dataset.rouletteOpts) : {};
     const r = new window.RuwaaRoulette(el, opts);
     const set = (cat) => r.setItems(cat === "all" ? P.all() : P.list(cat));
-    set(el.dataset.roulette || "all");
+    const hashCat = (location.hash || "").slice(1);
+    const first = el.hasAttribute("data-hash") && G.categories.some((c) => c.id === hashCat) ? hashCat : el.dataset.roulette || "all";
+    set(first);
     const chips = document.querySelector(el.dataset.chips || "[data-roulette-chips]");
     if (chips) {
       chips.querySelectorAll("[data-cat]").forEach((b) =>

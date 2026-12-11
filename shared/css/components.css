@@ -15,6 +15,7 @@
 .rm-ph-icon { position: absolute; left: 50%; top: 50%; width: clamp(22px, 14%, 40px); aspect-ratio: 1; transform: translate(-50%, -50%); color: #e8c987; opacity: .34; z-index: 1; pointer-events: none; }
 .rm-ph-icon svg { width: 100%; height: 100%; display: block; }
 .rm-ph-label {
+  white-space: nowrap; max-width: calc(100% - 28px); overflow: hidden; text-overflow: ellipsis;
   position: absolute; left: 14px; bottom: 12px; z-index: 1;
   font: 500 10px/1 var(--sans, system-ui); letter-spacing: .22em; text-transform: uppercase;
   color: rgba(246, 241, 231, .55);
@@ -86,3 +87,12 @@
   [data-reveal] { opacity: 1; transform: none; transition: none; }
   * { scroll-behavior: auto !important; }
 }
+
+/* Date and time pickers: gold icon instead of the system gray */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+  cursor: pointer; opacity: .85;
+  filter: invert(62%) sepia(46%) saturate(520%) hue-rotate(3deg) brightness(95%);
+}
+input[type="date"]::-webkit-datetime-edit, input[type="time"]::-webkit-datetime-edit { padding: 0; }
+input[type="date"]:invalid::-webkit-datetime-edit, input[type="time"]:invalid::-webkit-datetime-edit { opacity: .55; }
