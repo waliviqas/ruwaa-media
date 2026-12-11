@@ -292,3 +292,19 @@ section { position: relative; }
   .chips::-webkit-scrollbar { display: none; }
   .chips button { flex: none; }
 }
+
+/* ---- Round 3 ---- */
+/* Home: header logo waits until the hero logo scrolls away */
+.is-home .header:not(.is-scrolled) .brand { opacity: 0; pointer-events: none; }
+.header .brand { transition: opacity .6s var(--ease); }
+/* Page transitions */
+body { animation: pageIn .7s var(--ease) both; }
+body.is-leaving { animation: none; opacity: 0; transition: opacity .35s ease; }
+@keyframes pageIn { from { opacity: 0; } to { opacity: 1; } }
+/* Mobile menu extras */
+.nav-extra { display: none; }
+@media (max-width: 860px) {
+  .nav-extra { display: flex; gap: 26px; position: absolute; bottom: 44px; }
+  .nav .nav-extra a { font: 400 11px/1 var(--sans); letter-spacing: .26em; text-transform: uppercase; color: var(--gold); }
+}
+@media (prefers-reduced-motion: reduce) { body { animation: none; } }

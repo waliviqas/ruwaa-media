@@ -33,3 +33,18 @@
     tabs.addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) show(b.dataset.cat); });
   }
 })();
+
+// Soft fade between pages of the site.
+(function () {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[href]");
+    if (!a || a.target || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin !== location.origin || url.pathname === location.pathname || url.protocol === "mailto:") return;
+    e.preventDefault();
+    document.body.classList.add("is-leaving");
+    setTimeout(() => (location.href = url.href), 320);
+  });
+  window.addEventListener("pageshow", () => document.body.classList.remove("is-leaving"));
+})();
