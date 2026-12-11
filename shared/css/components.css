@@ -12,6 +12,8 @@
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .22; mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
+.rm-ph-icon { position: absolute; left: 50%; top: 50%; width: clamp(22px, 14%, 40px); aspect-ratio: 1; transform: translate(-50%, -50%); color: #e8c987; opacity: .34; z-index: 1; pointer-events: none; }
+.rm-ph-icon svg { width: 100%; height: 100%; display: block; }
 .rm-ph-label {
   position: absolute; left: 14px; bottom: 12px; z-index: 1;
   font: 500 10px/1 var(--sans, system-ui); letter-spacing: .22em; text-transform: uppercase;

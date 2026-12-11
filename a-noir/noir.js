@@ -30,6 +30,7 @@
     };
     const current = tabs.querySelector('[aria-pressed="true"]');
     show(current ? current.dataset.cat : "all");
+    if (current) tabs.scrollLeft = current.offsetLeft - (tabs.clientWidth - current.offsetWidth) / 2;
     tabs.addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) show(b.dataset.cat); });
   }
 })();

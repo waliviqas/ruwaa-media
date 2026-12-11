@@ -11,6 +11,13 @@
     shoots: { glow: [222, 180, 120], base: ["#1c1510", "#0a0807"], accent: [240, 220, 190] },
   };
 
+  const ICONS = {
+    weddings: '<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M12 3l1.6 2.2L12 7.4 10.4 5.2z"/>',
+    events: '<path d="M12 3l1.8 7.2L21 12l-7.2 1.8L12 21l-1.8-7.2L3 12l7.2-1.8z"/>',
+    sports: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 3 3 9.8 0 12.8M18.4 5.6c-3 3-3 9.8 0 12.8"/>',
+    shoots: '<rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="4"/><path d="M8 7l1.5-3h5L16 7"/>',
+  };
+
   function rng(seed) {
     let s = seed % 2147483647;
     if (s <= 0) s += 2147483646;
@@ -78,6 +85,12 @@
       el.style.backgroundImage = p.bg;
       el.setAttribute("role", "img");
       el.setAttribute("aria-label", `${p.catTitle} placeholder ${p.index + 1}`);
+      if (opts.icon !== false && ICONS[p.cat]) {
+        const ic = document.createElement("span");
+        ic.className = "rm-ph-icon";
+        ic.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true">${ICONS[p.cat]}</svg>`;
+        el.appendChild(ic);
+      }
       if (opts.label !== false) {
         const tag = document.createElement("span");
         tag.className = "rm-ph-label";
