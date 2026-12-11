@@ -314,7 +314,8 @@
   document.querySelectorAll("[data-cinema-ring]").forEach((el) => {
     const ring = new CinemaRing(el);
     const set = (cat) => ring.setItems(cat === "all" ? P.all() : P.list(cat));
-    set(el.dataset.cinemaRing || "all");
+    const hashCat = location.hash.slice(1);
+    set(el.hasAttribute("data-hash") && window.RUWAA_GALLERY.categories.some((c) => c.id === hashCat) ? hashCat : el.dataset.cinemaRing || "all");
     const chips = document.querySelector(el.dataset.chips);
     if (chips) {
       chips.querySelectorAll("[data-cat]").forEach((b) =>
