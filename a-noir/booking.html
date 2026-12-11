@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking · Ruwaa Media</title>
+  <meta name="description" content="Ruwaa Media photographs weddings, mehndis, events, sports and portraits with elegance and care. Request your date.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="../assets/logo/logo-gold.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/css/components.css">
+  <link rel="stylesheet" href="noir.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Ruwaa Media home">
+        <img src="../assets/logo/logo-gold.png" alt="">
+        <span class="brand-word"><b>RUWAA</b><small>MEDIA</small></span>
+      </a>
+      <button class="menu-btn" data-menu-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav" data-menu aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="galleries.html">Galleries</a>
+        <a href="booking.html" aria-current="page">Booking</a>
+        <a class="btn" href="booking.html">Request a date</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow center">Booking</span>
+        <h1 class="display">Request your <em>date</em></h1>
+        <p class="lede">Tell us about your event. We'll check our team's availability and reach out by email and phone with your price.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap booking">
+        <aside class="booking-aside" data-reveal>
+          <div style="position:relative">
+            <div data-photo="weddings:9" data-label="off"></div>
+            <div class="quote"><p>&ldquo;Every request is read by a person, never an automated calendar.&rdquo;</p></div>
+          </div>
+          <ol class="mini-steps">
+            <li><b>01</b><span>Send your request with the date, time, location and details.</span></li>
+            <li><b>02</b><span>We confirm availability and reply by email and phone with your price.</span></li>
+            <li><b>03</b><span>You confirm, and your date is set.</span></li>
+          </ol>
+        </aside>
+        <div data-reveal style="--d:120ms">
+          <form class="form" data-booking novalidate>
+            <div class="rm-field span-3"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" placeholder="Your name"><span class="rm-field-error"></span></div>
+            <div class="rm-field span-3"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"><span class="rm-field-error"></span></div>
+            <div class="rm-field span-3"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(919) 555-0123"><span class="rm-field-error"></span></div>
+            <div class="rm-field span-3"><label for="f-type">Type of event</label>
+              <select id="f-type" name="eventType">
+                <option value="" selected disabled>Choose one</option>
+                <option>Wedding / Nikkah</option><option>Mehndi</option><option>Walima / Reception</option><option>Event</option><option>Sports</option><option>Graduation shoot</option><option>Portrait / Photo shoot</option><option>Brand shoot</option><option>Other</option>
+              </select><span class="rm-field-error"></span></div>
+            <div class="rm-field span-2"><label for="f-date">Date</label><input id="f-date" name="date" type="date"><span class="rm-field-error"></span></div>
+            <div class="rm-field span-2"><label for="f-time">Start time</label><input id="f-time" name="time" type="time"><span class="rm-field-error"></span></div>
+            <div class="rm-field span-2"><label for="f-dur">Duration</label>
+              <select id="f-dur" name="duration">
+                <option value="" selected disabled>Hours</option>
+                <option>1 hour</option><option>2 hours</option><option>3 hours</option><option>4 hours</option><option>5 hours</option><option>6 hours</option><option>8+ hours / full day</option><option>Not sure yet</option>
+              </select><span class="rm-field-error"></span></div>
+            <div class="rm-field span-6"><label for="f-loc">Location</label><input id="f-loc" name="location" autocomplete="street-address" placeholder="Venue name and city"><span class="rm-field-error"></span></div>
+            <div class="rm-field span-6"><label for="f-details">About your event</label><textarea id="f-details" name="details" placeholder="Please describe your event in a few sentences: what it is, how many guests, and anything we should know."></textarea><span class="rm-field-error"></span></div>
+            <p class="rm-form-error" role="alert"></p>
+            <div class="form-foot">
+              <small>All fields are required. Nothing is booked until we've talked and you've confirmed.</small>
+              <button class="btn solid" type="submit">Send request <span class="arrow">&rarr;</span></button>
+            </div>
+          </form>
+          <div class="rm-form-done" tabindex="-1" hidden>
+            <img src="../assets/logo/logo-gold.png" alt="">
+            <h2>Thank you, <span data-done-name></span>.</h2>
+            <div class="status"><i></i>Request pending</div>
+            <p class="lede" style="margin:0 auto">We're checking our availability now. We'll reach out by email and phone with your price.</p>
+            <p style="color:var(--faint);margin-top:22px;font-size:14px" data-done-summary></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/logo/logo-gold.png" alt=""><span class="brand-word"><b>RUWAA</b><small>MEDIA</small></span></a>
+          <p>Wedding, event, sports and portrait photography. Based in North Carolina.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="galleries.html">Galleries</a></li><li><a href="booking.html">Booking</a></li></ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a data-link="email" data-show href="#">Email</a></li>
+            <li><a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a data-link="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base"><span>&copy; <span data-year></span> Ruwaa Media</span><span>Crafted with care</span></div>
+    </div>
+  </footer>
+
+  <script src="../shared/js/config.js"></script>
+  <script src="../shared/js/gallery-data.js"></script>
+  <script src="../shared/js/photos.js"></script>
+  <script src="../shared/js/lightbox.js"></script>
+  <script src="../shared/js/roulette.js"></script>
+  <script src="../shared/js/booking.js"></script>
+  <script src="../shared/js/site.js"></script>
+</body>
+</html>

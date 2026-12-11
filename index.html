@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruwaa Media · Design directions</title>
+  <link rel="icon" href="assets/logo/logo-gold.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --gold: #c9a35c; --ink: #f4efe6; --muted: rgba(244,239,230,.6); --line: rgba(244,239,230,.14); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0a0a0a; color: var(--ink); font: 300 16px/1.6 "Jost", sans-serif; min-height: 100vh; }
+    main { max-width: 1100px; margin: 0 auto; padding: 80px 28px; }
+    header { text-align: center; margin-bottom: 64px; }
+    header img { width: 64px; margin: 0 auto 18px; display: block; }
+    h1 { font: 300 clamp(36px, 5vw, 56px)/1.1 "Cormorant Garamond", serif; margin: 0; }
+    header p { color: var(--muted); max-width: 60ch; margin: 16px auto 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    a.card { display: block; color: inherit; text-decoration: none; border: 1px solid var(--line); padding: 34px 30px; transition: border-color .4s, background .4s; }
+    a.card:hover { border-color: var(--gold); background: rgba(201,163,92,.05); }
+    .tag { font: 500 10.5px/1 "Jost"; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+    .card h2 { font: 400 34px/1.1 "Cormorant Garamond", serif; margin: 14px 0 10px; }
+    .card p { color: var(--muted); margin: 0 0 18px; font-size: 15px; }
+    .swatches { display: flex; gap: 6px; }
+    .swatches i { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line); }
+    footer { margin-top: 60px; color: var(--muted); font-size: 14px; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="assets/logo/logo-gold.png" alt="Ruwaa Media logo">
+      <h1>Ruwaa Media: design directions</h1>
+      <p>Each direction is a full three-page site: Home, Galleries and Booking. Photos are placeholders until the real albums arrive. Pick the one that feels most like Ruwaa.</p>
+    </header>
+    <div class="grid">
+      <a class="card" href="a-noir/index.html">
+        <span class="tag">Direction A · Main</span>
+        <h2>Noir</h2>
+        <p>Black and gold, luxury-editorial. The photo roulette sits right under the name on the first screen.</p>
+        <div class="swatches"><i style="background:#0a0a0a"></i><i style="background:#c9a35c"></i><i style="background:#f4efe6"></i></div>
+      </a>
+    </div>
+    <footer>Ruwaa Media · draft designs</footer>
+  </main>
+</body>
+</html>

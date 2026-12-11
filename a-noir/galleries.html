@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galleries · Ruwaa Media</title>
+  <meta name="description" content="Ruwaa Media photographs weddings, mehndis, events, sports and portraits with elegance and care. Request your date.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="../assets/logo/logo-gold.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/css/components.css">
+  <link rel="stylesheet" href="noir.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Ruwaa Media home">
+        <img src="../assets/logo/logo-gold.png" alt="">
+        <span class="brand-word"><b>RUWAA</b><small>MEDIA</small></span>
+      </a>
+      <button class="menu-btn" data-menu-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav" data-menu aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="galleries.html" aria-current="page">Galleries</a>
+        <a href="booking.html">Booking</a>
+        <a class="btn" href="booking.html">Request a date</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow center">The work</span>
+        <h1 class="display">Galleries</h1>
+        <p class="lede">Weddings, events, sports and portraits. Choose a collection, then tap any photograph to see it full screen.</p>
+      </div>
+    </section>
+    <div class="tabs-bar">
+      <div class="wrap">
+        <div class="tabs" data-wall-tabs role="group" aria-label="Choose a gallery">
+          <button data-cat="all">All work</button>
+          <button data-cat="weddings">Weddings</button>
+          <button data-cat="events">Events</button>
+          <button data-cat="sports">Sports</button>
+          <button data-cat="shoots">Photo Shoots</button>
+        </div>
+        <span class="wall-count" data-wall-count></span>
+      </div>
+    </div>
+    <section class="wall-section">
+      <div class="wrap"><div class="rm-wall" data-wall="all"></div></div>
+    </section>
+    <section class="section cta">
+      <div class="wrap" data-reveal>
+        <span class="eyebrow center">Like what you see?</span>
+        <h2 class="display">Let's talk about <em>your</em> day.</h2>
+        <a class="btn solid" href="booking.html">Request your date <span class="arrow">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/logo/logo-gold.png" alt=""><span class="brand-word"><b>RUWAA</b><small>MEDIA</small></span></a>
+          <p>Wedding, event, sports and portrait photography. Based in North Carolina.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="galleries.html">Galleries</a></li><li><a href="booking.html">Booking</a></li></ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a data-link="email" data-show href="#">Email</a></li>
+            <li><a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a data-link="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base"><span>&copy; <span data-year></span> Ruwaa Media</span><span>Crafted with care</span></div>
+    </div>
+  </footer>
+
+  <script src="../shared/js/config.js"></script>
+  <script src="../shared/js/gallery-data.js"></script>
+  <script src="../shared/js/photos.js"></script>
+  <script src="../shared/js/lightbox.js"></script>
+  <script src="../shared/js/roulette.js"></script>
+  <script src="../shared/js/site.js"></script>
+</body>
+</html>
