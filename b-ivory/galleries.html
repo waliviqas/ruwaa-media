@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galleries · Ruwaa Media</title>
+  <meta name="description" content="Wedding, event, sports and photo shoot galleries by Ruwaa Media, a photography team in North Carolina.">
+  <meta name="theme-color" content="#FBF8F2">
+  <link rel="icon" href="../assets/logo/logo-original.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/css/components.css">
+  <link rel="stylesheet" href="ivory.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="bar">
+      <nav class="nav-left" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="galleries.html" aria-current="page">Galleries</a>
+        <a href="booking.html">Booking</a>
+      </nav>
+      <a class="brand" href="index.html" aria-label="Ruwaa Media home">
+        <img src="../assets/logo/logo-original.png" alt="" width="28" height="37">
+        <span>Ruwaa Media</span>
+      </a>
+      <div class="bar-end">
+        <a class="nav-ig" data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn btn-sm" href="booking.html">Request a date</a>
+        <button class="menu-btn" data-menu-toggle aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <nav class="drawer" id="drawer" data-menu aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="galleries.html" aria-current="page">Galleries</a>
+    <a href="booking.html">Booking</a>
+    <a class="btn" href="booking.html">Request your date</a>
+    <div class="drawer-contact">
+      <a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a data-link="email" href="#">Email</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">The work</span>
+        <h1 class="display">The <em>Galleries</em></h1>
+        <p class="lede">Weddings, events, sports and photo shoots. Choose a collection, then tap any photograph to see it full screen.</p>
+      </div>
+    </section>
+    <div class="tabs-bar">
+      <div class="wrap">
+        <div class="tabs" data-wall-tabs role="group" aria-label="Choose a gallery">
+          <button type="button" data-cat="all">All work</button>
+          <button type="button" data-cat="weddings">Weddings</button>
+          <button type="button" data-cat="events">Events</button>
+          <button type="button" data-cat="sports">Sports</button>
+          <button type="button" data-cat="shoots">Photo Shoots</button>
+        </div>
+      </div>
+    </div>
+    <section class="wall-section" aria-labelledby="intro-title">
+      <div class="wrap">
+        <div class="intro" data-intro>
+          <div>
+            <h2 id="intro-title" data-intro-title aria-live="polite">All work</h2>
+            <p data-intro-text></p>
+          </div>
+          <span class="wall-count" data-wall-count></span>
+        </div>
+        <div class="rm-wall" data-wall="all"></div>
+      </div>
+    </section>
+    <section class="section cta" aria-labelledby="cta-title">
+      <div class="wrap" data-reveal>
+        <span class="eyebrow">Like what you see?</span>
+        <h2 class="h2" id="cta-title">Let's talk about <em>your</em> day.</h2>
+        <a class="btn" href="booking.html">Request your date <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <img class="footer-logo" src="../assets/logo/logo-original.png" alt="" width="46" height="62">
+      <p class="footer-name">Ruwaa Media</p>
+      <p class="footer-sub">Wedding, event, sports and portrait photography · North Carolina</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="galleries.html">Galleries</a>
+        <a href="booking.html">Booking</a>
+      </nav>
+      <div class="footer-links footer-contact">
+        <a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+        <a data-link="email" data-show href="#">Email</a>
+        <a data-link="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <a data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a>
+      </div>
+      <div class="footer-base"><span>&copy; <span data-year></span> Ruwaa Media</span><span>Every request answered by a person</span></div>
+    </div>
+  </footer>
+
+  <script src="../shared/js/config.js"></script>
+  <script src="../shared/js/gallery-data.js"></script>
+  <script src="../shared/js/photos.js"></script>
+  <script src="../shared/js/lightbox.js"></script>
+  <script src="../shared/js/site.js"></script>
+  <script src="ivory.js"></script>
+</body>
+</html>
