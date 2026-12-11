@@ -25,7 +25,8 @@
 [data-reveal].is-in { opacity: 1; transform: none; }
 
 /* Roulette */
-.rm-roulette { position: relative; user-select: none; -webkit-user-select: none; }
+.rm-roulette { position: relative; user-select: none; -webkit-user-select: none; overflow-x: clip; }
+@supports not (overflow: clip) { .rm-roulette { overflow: hidden; } }
 .rm-roulette-stage { position: relative; width: 100%; touch-action: pan-y; cursor: grab; }
 .rm-roulette-stage:active { cursor: grabbing; }
 .rm-roulette-ring { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }

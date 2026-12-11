@@ -102,7 +102,8 @@ img { max-width: 100%; display: block; }
   .hero { padding-top: 104px; }
   .hero-grid { grid-template-columns: 1fr; text-align: center; }
   .hero-side, .hero-side.right { align-items: center; text-align: center; }
-  .hero-arch { width: min(78vw, 360px); margin: 0 auto; order: -1; }
+  .hero-arch { width: min(62vw, 300px); margin: 6px auto 0; }
+  .hero-name { font-size: 44px; }
   .hero-side.right { order: 2; }
 }
 
