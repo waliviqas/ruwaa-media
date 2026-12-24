@@ -1,0 +1,113 @@
+<Rive version="1" kind="fragment">
+    <Artboard defaultStateMachineId="0:90" width="561" height="751" name="LogoShine" id="0:1">
+
+        <Node x="203" y="481" scaleX="0" scaleY="0" name="Glint" id="0:40">
+            <Shape name="Glow">
+                <Ellipse width="150" height="150" originX="0.5" originY="0.5" name="Path"/>
+                <Fill fillRule="clockwise" name="Fill">
+                    <SolidColor colorValue="99F6D592" name="Color"/>
+                    <Feather strength="36" name="Feather"/>
+                </Fill>
+            </Shape>
+            <Shape rotation="0.7853982" scaleX="0.55" scaleY="0.55" name="Small star">
+                <PointsPath isClosed="true" name="Path">
+                    <StraightVertex x="0" y="-90"/>
+                    <StraightVertex x="11" y="-11"/>
+                    <StraightVertex x="90" y="0"/>
+                    <StraightVertex x="11" y="11"/>
+                    <StraightVertex x="0" y="90"/>
+                    <StraightVertex x="-11" y="11"/>
+                    <StraightVertex x="-90" y="0"/>
+                    <StraightVertex x="-11" y="-11"/>
+                </PointsPath>
+                <Fill name="Fill"><SolidColor colorValue="CCFFF3D6" name="Color"/></Fill>
+            </Shape>
+            <Shape name="Star">
+                <PointsPath isClosed="true" name="Path">
+                    <StraightVertex x="0" y="-90"/>
+                    <StraightVertex x="9" y="-9"/>
+                    <StraightVertex x="90" y="0"/>
+                    <StraightVertex x="9" y="9"/>
+                    <StraightVertex x="0" y="90"/>
+                    <StraightVertex x="-9" y="9"/>
+                    <StraightVertex x="-90" y="0"/>
+                    <StraightVertex x="-9" y="-9"/>
+                </PointsPath>
+                <Fill name="Fill"><SolidColor colorValue="FFFFF8E6" name="Color"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node opacity="0.92" name="Gold core">
+            <ClippingShape sourceId="0:31" name="Clip"/>
+            <Image x="280.5" y="375.5" assetId="0:61" name="Gold"/>
+        </Node>
+        <Node opacity="0.45" name="Gold mid">
+            <ClippingShape sourceId="0:32" name="Clip"/>
+            <Image x="280.5" y="375.5" assetId="0:61" name="Gold"/>
+        </Node>
+        <Node opacity="0.22" name="Gold soft">
+            <ClippingShape sourceId="0:33" name="Clip"/>
+            <Image x="280.5" y="375.5" assetId="0:61" name="Gold"/>
+        </Node>
+
+        <Image x="280.5" y="375.5" assetId="0:60" name="Logo"/>
+
+        <Node x="-150" y="375.5" rotation="0.3490659" name="Sweep" id="0:30">
+            <Shape name="Band core" id="0:31">
+                <Rectangle width="80" height="1600" originX="0.5" originY="0.5" name="Path"/>
+            </Shape>
+            <Shape name="Band mid" id="0:32">
+                <Rectangle width="170" height="1600" originX="0.5" originY="0.5" name="Path"/>
+            </Shape>
+            <Shape name="Band soft" id="0:33">
+                <Rectangle width="290" height="1600" originX="0.5" originY="0.5" name="Path"/>
+            </Shape>
+        </Node>
+
+        <LinearAnimation loopValue="loop" duration="420" fps="60" name="Shine" id="0:80">
+            <KeyedObject objectId="0:30">
+                <KeyedProperty property="x">
+                    <KeyFrameDouble value="-150" frame="66" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.4" y1="0" x2="0.6" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="770" frame="162"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:40">
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="0" frame="100" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.2" y1="0.7" x2="0.3" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="112" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.5" y1="0" x2="0.8" y2="0.4"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="144"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="0" frame="100" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.2" y1="0.7" x2="0.3" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="112" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.5" y1="0" x2="0.8" y2="0.4"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="144"/>
+                </KeyedProperty>
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="100" interpolationType="linear"/>
+                    <KeyFrameDouble value="0.7853982" frame="144"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <StateMachine name="Play" id="0:90">
+            <StateMachineLayer name="Layer 1" id="0:91">
+                <EntryState>
+                    <StateTransition stateToId="0:92"/>
+                </EntryState>
+                <AnimationState x="200" animationId="0:80" id="0:92"/>
+            </StateMachineLayer>
+        </StateMachine>
+    </Artboard>
+    <ImageAsset file="../../assets/logo/logo-original.png" name="logo" id="0:60"/>
+    <ImageAsset file="../../assets/logo/logo-gold.png" name="logo-gold" id="0:61"/>
+</Rive>
